@@ -2,7 +2,7 @@
 import { useState, useEffect } from 'react';
 import ProductForm from '../components/ProductForm';
 
-const API_BASE_URL = 'https://backend-examen.onrender.com'; 
+const API_BASE_URL = 'https://backend-examen.onrender.com';
 
 export default function Home() {
   const [products, setProducts] = useState([]);
