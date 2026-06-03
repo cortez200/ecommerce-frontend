@@ -1,7 +1,7 @@
 'use client';
 import { useState, useEffect } from 'react';
 
-const API_BASE_URL = 'https://backend-examen.onrender.com';
+const API_BASE_URL = 'https://backend-examen-fodv.onrender.com';
 
 export default function ProductForm({ onProductCreated, editingProduct, clearEditing }) {
   const [formData, setFormData] = useState({ name: '', description: '', price: '', stock: '' });
